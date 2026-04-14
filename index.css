@@ -1,0 +1,154 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fafafa;
+  color: #262626;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background: white;
+  border-bottom: 1px solid #dbdbdb;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 28px;
+  height: 28px;
+}
+
+.navbar-left span {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.navbar-right button {
+  border: none;
+  background: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+  margin-left: 12px;
+}
+
+.header-users {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  padding: 10px 0;
+  background: white;
+  border-bottom: 1px solid #dbdbdb;
+  font-size: 0.95rem;
+  color: #262626;
+}
+
+.header-users span {
+  font-weight: 600;
+}
+
+.stories {
+  display: flex;
+  gap: 12px;
+  padding: 14px 16px;
+  background: white;
+  overflow-x: auto;
+  border-bottom: 1px solid #dbdbdb;
+}
+
+.story {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 72px;
+  text-align: center;
+}
+
+.story img {
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  border: 2px solid #ff2f70;
+  object-fit: cover;
+}
+
+.story p {
+  margin: 8px 0 0;
+  font-size: 0.85rem;
+  color: #262626;
+}
+
+.feed {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.post {
+  background: white;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  overflow: hidden;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+}
+
+.post-header img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.post-header div {
+  display: flex;
+  flex-direction: column;
+}
+
+.post-header strong {
+  font-size: 0.95rem;
+}
+
+.post-header span {
+  color: #8e8e8e;
+  font-size: 0.82rem;
+}
+
+.post-img {
+  width: 100%;
+  display: block;
+}
+
+.post-body {
+  padding: 12px;
+}
+
+.post-body p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+@media (max-width: 540px) {
+  .feed {
+    padding: 12px;
+  }
+
+  .stories {
+    padding: 12px;
+  }
+}
